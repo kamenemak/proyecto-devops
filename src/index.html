@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserva de horas médicas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Centro Médico Demo</h1>
+    <p>Reserva de horas médicas (entorno de simulación)</p>
+  </header>
+  <main>
+    <section class="estado" aria-label="Estado del servicio">
+      <span class="punto"></span> Servicio operativo · versión 1.0.0
+    </section>
+    <section>
+      <h2>Formulario de reserva</h2>
+      <p class="aviso">Simulación académica: no ingrese datos personales reales. Este formulario no envía ni almacena información.</p>
+      <form>
+        <label for="paciente">Nombre del paciente</label>
+        <input id="paciente" type="text" placeholder="Paciente de prueba" autocomplete="off">
+        <label for="especialidad">Especialidad</label>
+        <select id="especialidad">
+          <option>Medicina general</option>
+          <option>Pediatría</option>
+          <option>Kinesiología</option>
+        </select>
+        <label for="fecha">Fecha</label>
+        <input id="fecha" type="date">
+        <label for="hora">Hora</label>
+        <input id="hora" type="time">
+        <button type="button">Reservar (simulado)</button>
+      </form>
+    </section>
+    <section>
+      <h2>Datos de atención</h2>
+      <ul>
+        <li>Horario: lunes a viernes, 08:00 a 17:00</li>
+        <li>Dirección: Av. Ejemplo 123</li>
+        <li>Contacto: contacto@example.com</li>
+      </ul>
+    </section>
+  </main>
+  <footer>DEVPS1301 · Proyecto DevOps integrador</footer>
+</body>
+</html>
